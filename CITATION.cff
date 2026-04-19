@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+type: book
+title: "AI Governance: The Foundation for Organized AI in Production"
+message: "If you use or reference this book, please cite it as below."
+authors:
+  - family-names: Bastos
+    given-names: Fabio
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.19655870"
+    description: "Zenodo DOI for the first edition"
+url: "https://doi.org/10.5281/zenodo.19655870"
+repository: "https://github.com/thinkneo-ai/ai-governance-book"
+license: CC-BY-4.0
+date-released: "2026-04-20"
+publisher:
+  name: "ThinkNEO Publications"
+edition: "First Edition"
+abstract: >-
+  A field guide to AI governance as an operational practice — not compliance
+  theater, not a checklist of ethical principles, but the daily work of running
+  AI systems with the rigor organizations already apply to financial and
+  industrial systems where the consequences of failure are real.
+keywords:
+  - ai-governance
+  - llm
+  - enterprise-ai
+  - runtime-guardrails
+  - ai-observability
+  - ai-finops
+  - control-plane
+  - field-guide
